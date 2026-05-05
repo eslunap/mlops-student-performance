@@ -1,0 +1,15 @@
+data:
+  path: data/student-mat.csv
+  target_column: G3
+  test_size: 0.2
+  random_state: 42
+
+model:
+  n_estimators: 100
+  max_depth: 5
+  random_state: 42
+
+mlflow:
+  tracking_uri: file:./mlruns
+  experiment_name: student_performance_classification
+  registered_model_name: student_performance_random_forest
